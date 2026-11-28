@@ -1,0 +1,27 @@
+/* Páginas das coleções do Babi Noli Design */
+html{background:#DDCAAE}
+.pagina.larga{max-width:60rem}
+.cabeca-colecao{text-align:center;padding:1rem 0 .5rem}
+.cabeca-colecao h1{font-family:var(--serif);font-weight:600;font-size:2rem;line-height:1.2;margin:0}
+.cabeca-colecao .tema{font-family:var(--serif);color:var(--oliva);font-size:1.05rem;margin:.8rem auto 0;max-width:34rem}
+.cabeca-colecao .escala-linha{justify-content:center;margin-top:1rem}
+.galeria{list-style:none;margin:2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem 1rem;align-items:start}
+.galeria li{margin:0}
+.galeria figure{margin:0}
+.galeria a{display:block;border-radius:12px;overflow:hidden;box-shadow:0 12px 28px -16px rgba(36,23,19,.6);background:#fff}
+.galeria img{display:block;width:100%;height:auto;transition:transform .4s ease}
+.galeria a:hover img{transform:scale(1.03)}
+.galeria figcaption{font-family:var(--serif);font-size:.95rem;margin:.45rem .2rem 0;color:var(--marrom)}
+.colecao .entenda{margin-left:auto;margin-right:auto}
+/* janelas das coleções na página Design */
+.colecoes{margin-top:2.5rem}
+.colecoes h2{font-family:var(--serif);font-weight:600;font-size:1.5rem;text-align:center;margin:0}
+.janelas.colecoes-lista li:first-child{grid-column:auto}
+.janelas.colecoes-lista li:first-child .rotulo{font-size:1.15rem}
+/* ampliação */
+.ampliada{position:fixed;inset:0;z-index:50;background:rgba(20,14,11,.92);display:flex;align-items:center;justify-content:center;padding:max(1rem,env(safe-area-inset-top)) 1rem;cursor:zoom-out}
+.ampliada img{max-width:100%;max-height:100%;width:auto;height:auto;border-radius:8px}
+.ampliada button{position:absolute;top:max(.8rem,env(safe-area-inset-top));right:.8rem;font:inherit;font-size:.9rem;padding:.4rem .9rem;border-radius:999px;border:0;background:#fff;color:#241713;cursor:pointer}
+@media (max-width:720px){.galeria{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.cabeca-colecao h1{font-size:1.6rem}.galeria{grid-template-columns:1fr 1fr;gap:1rem .7rem}}
+@media (prefers-reduced-motion:reduce){.galeria img{transition:none}}
