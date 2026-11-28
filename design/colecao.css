@@ -8,8 +8,9 @@ html{background:#DDCAAE}
 .galeria{list-style:none;margin:2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem 1rem;align-items:start}
 .galeria li{margin:0}
 .galeria figure{margin:0}
-.galeria a{display:block;border-radius:12px;overflow:hidden;box-shadow:0 12px 28px -16px rgba(36,23,19,.6);background:#fff}
-.galeria img{display:block;width:100%;height:auto;transition:transform .4s ease}
+.galeria a{display:block;border-radius:12px;overflow:hidden;box-shadow:0 12px 28px -16px rgba(36,23,19,.6);background:#fff;aspect-ratio:1/1}
+/* miniaturas todas quadradas; ao ampliar, a imagem aparece inteira */
+.galeria img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%;transition:transform .4s ease}
 .galeria a:hover img{transform:scale(1.03)}
 .galeria figcaption{font-family:var(--serif);font-size:.95rem;margin:.45rem .2rem 0;color:var(--marrom)}
 .colecao .entenda{margin-left:auto;margin-right:auto}
