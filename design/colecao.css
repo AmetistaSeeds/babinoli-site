@@ -25,3 +25,10 @@ html{background:#DDCAAE}
 @media (max-width:720px){.galeria{grid-template-columns:1fr 1fr}}
 @media (max-width:480px){.cabeca-colecao h1{font-size:1.6rem}.galeria{grid-template-columns:1fr 1fr;gap:1rem .7rem}}
 @media (prefers-reduced-motion:reduce){.galeria img{transition:none}}
+/* leão que muda de expressão (página do leão) */
+.palco-leao{margin:2rem auto 0;max-width:20rem;text-align:center}
+.palco-leao .palco{border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 12px 28px -16px rgba(36,23,19,.6)}
+.palco-leao .palco img{display:block;width:100%;height:auto}
+.palco-leao .botoes{display:flex;gap:.6rem;justify-content:center;margin-top:.9rem}
+.palco-leao button{font:inherit;font-size:.9rem;padding:.45rem 1rem;border-radius:999px;border:0;background:#fff;color:#241713;cursor:pointer;box-shadow:0 6px 14px -10px rgba(36,23,19,.6)}
+.palco-leao button[aria-pressed="true"]{background:#241713;color:#fff}
