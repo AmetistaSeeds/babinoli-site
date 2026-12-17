@@ -1,0 +1,10 @@
+# Enderecos antigos do babinoli.com -> enderecos atuais (301 de verdade, sem pagina-ponte).
+# Os destinos seguem as canonicas que o site publica hoje.
+/sobre /sobre/ 301
+/sobre.html /sobre/ 301
+/musica /music/meu-espaco-seguro 301
+/musica.html /music/meu-espaco-seguro 301
+/letras /music/letras 301
+/letras.html /music/letras 301
+/ia /sobre/ia 301
+/ia.html /sobre/ia 301
