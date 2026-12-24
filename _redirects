@@ -6,5 +6,8 @@
 /musica.html /music/meu-espaco-seguro 301
 /letras /music/letras 301
 /letras.html /music/letras 301
-/ia /sobre/ia 301
-/ia.html /sobre/ia 301
+/ia /sobre/ 301
+/ia.html /sobre/ 301
+/sobre/ia /sobre/ 301
+/en/sobre/ia /en/sobre/ 301
+/de/sobre/ia /de/sobre/ 301
