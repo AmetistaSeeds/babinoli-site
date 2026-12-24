@@ -78,8 +78,6 @@ body.design{background:#DDCAAE}
 .em-breve a:hover{color:var(--terracota)}
 .contato a[href]{color:var(--terracota)}
 
-/* Texto sobre a música na página da música */
-.sobre-music{margin-top:2.25rem}
 
 /* Capa (Meu Espaço Seguro) */
 .capa-fig{margin:0 0 1.5rem;width:min(100%,22rem)}
